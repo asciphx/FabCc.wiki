@@ -1,0 +1,37 @@
+Welcome to the FabCc wiki!
+## OOP
+```c++
+struct Book;
+struct Person;
+struct Book {
+  box<std::string> name = "Hello, world!";
+  box<Person> person; vec<Person> persons;
+  REG
+};
+REGIS(Book, name, person, persons)
+struct Person {
+  box<std::string> name;
+  box<int> age;
+  box<Book> book; vec<Book> books;
+  REG
+};
+REGIS(Person, name, age, book, books)
+```
+## to_json
+```c++
+  //Write C++ like Object-Oriented Programming
+  Book b{ "ts", Person{"js",33, Book{ "plus" }, vec<Book>{ Book{"1", Person { "sb1" }},Book{"2", Person { "sb2" }} }} };
+  b.person->book = Book{ "rs" };
+  Json x; to_json(x, &b);
+```
+
+## from_json
+```c++
+  Json x; Book b;
+  //json::parse
+  from_json(x = json::parse(R"(
+{"name":"ts","person":{"name":"js","age":33,"book":{"name":"ojbk","person":{"name":"fucker","age":0},
+"persons":[{"name":"stupid","age":1},{"name":"idoit","age":2},{"name":"bonkers","age":3,"book":{"name":"sb"}}]}}}
+)"), &b);
+  b.person->book->persons[2].name = "wwzzgg";//set obj proto
+```
