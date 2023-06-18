@@ -1,4 +1,4 @@
-Welcome to the FabCc wiki! [test link](8.129.58.72:8080)
+Welcome to the FabCc wiki! [test link](http://8.129.58.72:8080)
 ## OOP
 ```c++
 struct Book;
