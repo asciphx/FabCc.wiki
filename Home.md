@@ -1,6 +1,6 @@
 # Welcome to the FabCc wiki! [[test link]](http://8.129.58.72:8080)  
-- c++经典极简主义web后端项目v1.5版本现已发布！手搓抖音后台自媒体服务，支持206分片请求点播跳转，完美播放任何本地视频（现已修复所有bug）！  
-- The v1.5 version of the C++web backend project has now been released! Hand rub Tiktok background Personal media service, which supports 206 requests for on-demand jump, perfectly playing any local video (all bugs have been fixed)!
+- c++经典极简主义web后端项目v1.5版本现已发布！手搓抖音后台自媒体服务，支持206分片请求点播跳转，完美播放任何本地视频（现已修复客户端的close_wait异常）！  
+- The v1.5 version of the C++web backend project has now been released! Hand rub Tiktok background Personal media service, which supports 206 requests for on-demand jump, perfectly playing any local video (Client side close_wait exception is now fixed)!
 ## OOP
 ```c++
 struct Book;
