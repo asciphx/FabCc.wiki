@@ -1,6 +1,6 @@
 # Welcome to the FabCc wiki! [[test link]](http://8.129.58.72:8080)  
-- 2023年6月24日，发布v1.5高清重置版本！该版本经过长期测试，目前来看完整支持了Gzip压缩功能，可以极大提升主页的Qps。
-- On June 24, 2023, the v1.5 HD Remastered will be released! This version has been tested for a long time. At present, it fully supports the Gzip compression function, which can greatly improve the Qps of the home page.
+- 2023年6月24日，发布v1.5高清重置版本！该版本经过长期测试，目前来看完整支持了Gzip压缩功能。
+- On June 24, 2023, the v1.5 HD Remastered will be released! This version has been tested for a long time. At present, it fully supports the Gzip compression function.
 - c++经典极简主义web后端项目v1.5版本现已发布！手搓码造油管后台自媒体服务，支持206分片请求点播跳转，完美播放任何本地视频（现已修复客户端的close_wait异常）！  
 - The v1.5 version of the C++web backend project has now been released! Hand rub YouTube background Personal media service, which supports 206 requests for on-demand jump, perfectly playing any local video (Client side close_wait exception is now fixed)!
 - QQ[群]: 1082037157
