@@ -5,6 +5,8 @@
 - The v1.5 version of the C++web backend project has now been released! Hand rub YouTube background Personal media service, which supports 206 requests for on-demand jump, perfectly playing any local video (Client side close_wait exception is now fixed)!
 - 目前对windows支持不太好，因为wepoll不支持边缘触发模式。
 - At present, the support for windows is not very good, because wepoll does not support the edge trigger mode.
+- 2023年7月3日更新，优化了wepoll的水平触发模式，经过测试，目前没有发现什么bug。并且增加了一个计时功能，可以释放掉一些无用的长连接。
+- Updated on July 3, 2023, optimized the level trigger mode of wepoll. After testing, no bugs have been found so far. And a timing function is added, which can release some useless long connections.
 - QQ[群]: 1082037157
 
 ## OOP
