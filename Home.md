@@ -3,8 +3,8 @@
 - On June 26, 2023, the v1.5 UHD 8K REMASTERED will be released! This version has been tested for a long time. At present, it fully supports the Gzip compression function, the size of the unlocked video exceeds 4GB, and supports 8K video playback.
 - c++经典极简主义web后端项目v1.5版本现已发布！手撸油管后台自媒体服务，支持206分片请求点播跳转，完美播放任何本地视频（现已修复客户端的close_wait异常）！  
 - The v1.5 version of the C++web backend project has now been released! Hand rub YouTube background Personal media service, which supports 206 requests for on-demand jump, perfectly playing any local video (Client side close_wait exception is now fixed)!
-- 目前对windows支持不太好，因为wepoll不支持边缘触发模式，所以在windows上面是同步阻塞的，并发数量是线程数量的2倍，但是暂时在windows上面开发是允许的，而不是部署。
-- At present, the support for windows is not very good, because wepoll does not support the edge trigger mode, so it is synchronously blocked on windows, and the number of concurrency is twice the number of threads, but it is allowed to develop on windows temporarily, not to deploy.
+- 目前对windows支持不太好，因为wepoll不支持边缘触发模式。
+- At present, the support for windows is not very good, because wepoll does not support the edge trigger mode.
 - QQ[群]: 1082037157
 
 ## OOP
