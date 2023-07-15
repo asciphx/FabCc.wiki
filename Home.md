@@ -1,6 +1,6 @@
 # Welcome to the FabCc wiki! [[test link]](http://8.129.58.72:8080)  
-- 2023年6月26日，发布v1.5超高清8k重置版本！该版本经过长期测试，目前来看完整支持了Gzip压缩功能, 解锁视频的大小超过4GB，支持8K视频播放。
-- On June 26, 2023, the v1.5 UHD 8K REMASTERED will be released! This version has been tested for a long time. At present, it fully supports the Gzip compression function, the size of the unlocked video exceeds 4GB, and supports 8K video playback.
+- v1.5超高清8k重置版本更新！该版本经过长期测试，目前来看完整支持了Gzip压缩功能, 解锁视频的大小超过4GB，支持8K视频播放。
+- The v1.5 UHD 8K REMASTERED will be released! This version has been tested for a long time. At present, it fully supports the Gzip compression function, the size of the unlocked video exceeds 4GB, and supports 8K video playback.
 - c++经典极简主义web后端项目v1.5版本现已发布！手撸油管后台自媒体服务，支持206分片请求点播跳转，完美播放任何本地视频（现已修复客户端的close_wait异常）！  
 - The v1.5 version of the C++web backend project has now been released! Hand rub YouTube background Personal media service, which supports 206 requests for on-demand jump, perfectly playing any local video (Client side close_wait exception is now fixed)!
 - 2023年7月15日更新，将wepoll的水平触发模式模拟成epoll的边缘触发模式，极大程度降低了cpu的消耗！
