@@ -6,7 +6,7 @@
 - 2023年7月15日更新，将wepoll的水平触发模式模拟成epoll的边缘触发模式，极大程度降低了cpu的消耗！
 - Updated on July 15, 2023, the level trigger mode of wepoll is simulated as the edge trigger mode of epoll, which greatly reduces the consumption of CPU!
 - QQ[群]: 1082037157
-
+- 支持MinGW编译器， cmake -B build -G "MinGW Makefiles"替代 cmake -B build既可，但是MinGW不含有所有国家的字符集编码。
 ## OOP
 ```c++
 struct Book;
