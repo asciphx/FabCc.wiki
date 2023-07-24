@@ -28,7 +28,7 @@ REGIS(Person, name, age, book, books)
 ## to_json
 ```c++
   //Write C++ like Object-Oriented Programming
-  Book b{ "ts", Person{"js",33, Book{ "plus" }, vec<Book>{ Book{"1", Person { "sb1" }},Book{"2", Person { "sb2" }} }} };
+  Book b{ "ts", Person{"js",33, Book{ "plus" }, vec<Book>{ {"1", Person { "sb1" }},{"2", Person { "sb2" }} }} };
   b.person->book = Book{ "rs" };
   Json x; to_json(x, &b);
 ```
