@@ -5,8 +5,9 @@
 - The v1.5 version of the C++web backend project has now been released! Hand rub YouTube background Personal media service, which supports 206 requests for on-demand jump, perfectly playing any local video (Client side close_wait exception is now fixed)!
 - 2023年7月15日更新，将wepoll的水平触发模式模拟成epoll的边缘触发模式，极大程度降低了cpu的消耗！
 - Updated on July 15, 2023, the level trigger mode of wepoll is simulated as the edge trigger mode of epoll, which greatly reduces the consumption of CPU!
+- 支持MinGW编译器， cmake -B build -G "MinGW Makefiles"替代 cmake -B build既可。
+- Support MinGW compiler, cmake -B build -G "MinGW Makefiles" can replace cmake -B build.
 - QQ[群]: 1082037157
-- 支持MinGW编译器， cmake -B build -G "MinGW Makefiles"替代 cmake -B build既可，但是MinGW不含有所有国家的字符集编码。
 ## OOP
 ```c++
 struct Book;
