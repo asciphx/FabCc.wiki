@@ -7,6 +7,8 @@
 - Updated on July 15, 2023, the level trigger mode of wepoll is simulated as the edge trigger mode of epoll, which greatly reduces the consumption of CPU!
 - 支持MinGW编译器， cmake -B build -G "MinGW Makefiles"替代 cmake -B build既可。
 - Support MinGW compiler, cmake -B build -G "MinGW Makefiles" can replace cmake -B build.
+- 2023年8月4日更新，json部分额外支持了std::deque和std::list。
+- Updated on August 4, 2023, the json part additionally supports std::deque and std::list.
 - QQ[群]: 1082037157
 ## OOP
 ```c++
@@ -29,7 +31,7 @@ REGIS(Person, name, age, book, books)
 ## to_json
 ```c++
   //Write C++ like Object-Oriented Programming
-  Book b{ "ts", Person{"js",33, Book{ "plus" }, vec<Book>{ {"1", Person { "sb1" }},{"2", Person { "sb2" }} }} };
+  Book b{ "ts", Person{"js",33, Book{ "plus" }, vec<Book>{ {"1", Person { "sb1" }}, {"2", Person { "sb2" }} }} };
   b.person->book = Book{ "rs" };
   Json x; to_json(x, &b);
 ```
