@@ -7,8 +7,8 @@
 - Updated on July 15, 2023, the level trigger mode of wepoll is simulated as the edge trigger mode of epoll, which greatly reduces the consumption of CPU!
 - 支持MinGW编译器， cmake -B build -G "MinGW Makefiles"替代 cmake -B build既可。
 - Support MinGW compiler, cmake -B build -G "MinGW Makefiles" can replace cmake -B build.
-- 2023年8月5日更新，支持了c++14, 并且json部分额外支持了std::deque和std::list, 以及std::map, std::multimap, std::unordered_map, std::unordered_multimap,std::stack,std::array,std::set,std::forward_list,std::multiset,std::unordered_set,std::unordered_multiset。
-- Updated on August 5, 2023, support c++14 with the json part additionally supports std::deque and std::list and std::map, std::multimap, std::unordered_map, std::unordered_multimap,std::stack,std::array,std::set,std::forward_list,std::multiset,std::unordered_set,std::unordered_multiset.
+- 2023年8月5日更新，支持了c++14, 并且json部分额外支持了std::deque和std::list, 以及std::map, std::multimap, std::unordered_map, std::unordered_multimap,std::stack,std::array,std::set,std::forward_list,std::multiset,std::unordered_set,std::unordered_multiset。并且还支持现代json的get方法。
+- Updated on August 5, 2023, support c++14 with the json part additionally supports std::deque and std::list and std::map, std::multimap, std::unordered_map, std::unordered_multimap,std::stack,std::array,std::set,std::forward_list,std::multiset,std::unordered_set,std::unordered_multiset.And also supports the get method of modern json.
 - QQ[群]: 1082037157
 ## OOP
 ```c++
