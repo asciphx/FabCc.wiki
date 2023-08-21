@@ -7,8 +7,8 @@
 - Updated on July 15, 2023, the level trigger mode of wepoll is simulated as the edge trigger mode of epoll, which greatly reduces the consumption of CPU!
 - 支持MinGW编译器， cmake -B build -G "MinGW Makefiles"替代 cmake -B build既可。
 - Support MinGW compiler, cmake -B build -G "MinGW Makefiles" can replace cmake -B build.
-- 2023年8月5日更新，支持了c++14, 并且json部分额外支持了std::deque,std::list,std::map,std::multimap,std::unordered_map,std::unordered_multimap,std::stack,std::array,std::set,std::forward_list,std::multiset,std::unordered_set,std::unordered_multiset。并且还支持现代json的get方法。支持`cmake --build ./build --config Release -j`命令，并启动了多核编译选项。
-- Updated on August 5, 2023, support c++14 with the json part additionally supports std::deque,std::list,std::map,std::multimap,std::unordered_map,std::unordered_multimap,std::stack,std::array,std::set,std::forward_list,std::multiset,std::unordered_set,std::unordered_multiset.And also supports the get method of modern json. Support `cmake --build ./build --config Release -j` command, and enable multi-core compilation option.
+- 2023年8月21日更新，支持了c++11，不过呢代码量会稍微多一些。修复了一些在老版本C++中的bug，去掉了对std::tuple的依赖。
+- Updated on August 21, 2023, it supports c++11, but the amount of code will be slightly more.Fixed some bugs in older versions of C++, removed the dependency on std::tuple.
 - QQ[群]: 1082037157
 ## OOP
 ```c++
