@@ -7,8 +7,8 @@
 - Updated on July 15, 2023, the level trigger mode of wepoll is simulated as the edge trigger mode of epoll, which greatly reduces the consumption of CPU!
 - 支持MinGW编译器， cmake -B build -G "MinGW Makefiles"替代 cmake -B build既可。
 - Support MinGW compiler, cmake -B build -G "MinGW Makefiles" can replace cmake -B build.
-- 2023年8月21日更新，支持了c++11，不过呢代码量会稍微多一些。修复了一些在老版本C++中的bug，去掉了对std::tuple的依赖。
-- Updated on August 21, 2023, it supports c++11, but the amount of code will be slightly more.Fixed some bugs in older versions of C++, removed the dependency on std::tuple.
+- 2023年8月21日更新，支持了c++11，不过呢代码量会稍微多一些。修复了一些在老版本C++中的bug，去掉了对std::tuple的依赖。如果使用C++14及以上版本，那么可以少写一行代码。
+- Updated on August 21, 2023, it supports c++11, but the amount of code will be slightly more.Fixed some bugs in older versions of C++, removed the dependency on std::tuple. If you use C++14 and above, you can save one line of code.
 - QQ[群]: 1082037157
 ## OOP
 ```c++
