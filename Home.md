@@ -9,6 +9,8 @@
 - Support MinGW compiler, cmake -B build -G "MinGW Makefiles" can replace cmake -B build.
 - 2023年8月21日更新，支持了c++11，不过呢代码量会稍微多一些。修复了一些在老版本C++中的bug，去掉了对std::tuple的依赖。如果使用C++14及以上版本，那么可以少写一行代码。
 - Updated on August 21, 2023, it supports c++11, but the amount of code will be slightly more.Fixed some bugs in older versions of C++, removed the dependency on std::tuple. If you use C++14 and above, you can save one line of code.
+- 2023年10月1日更新，支持了http客户端，兼容jsonc，模拟现代json，不过个人时间有限简略的支持了一下。
+- Updated on October 1, 2023, it supports http client, is compatible with jsonc, and simulates modern json. However, my personal time is limited and I briefly support it.
 - QQ[群]: 1082037157
 ## OOP
 ```c++
