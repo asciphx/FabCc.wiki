@@ -11,6 +11,8 @@
 - Updated on August 21, 2023, it supports c++11, but the amount of code will be slightly more.Fixed some bugs in older versions of C++, removed the dependency on std::tuple. If you use C++14 and above, you can save one line of code.
 - 2023年10月5日更新，支持了http客户端，兼容jsonc，模拟现代json，不过个人时间有限简略的支持了一下，最后修复了一个gzip压缩导致崩溃的错误。
 - Updated on October 5, 2023, it supports http client, is compatible with jsonc, and simulates modern json. However, my personal time is limited and I briefly support it，finally fixed a crash bug caused by gzip compression.
+- 2023年12月3日更新，修复了keep-alive保活策略，默认大约是6秒左右，也就是类似于防抖函数，在6秒内执行就延续套接字的时长到6秒，若没有就关闭连接。
+- Updated on December 3, 2023, the keep-alive policy is fixed. The default is about 6 seconds, which is similar to the anti-shake function. If executed within 6 seconds, the socket duration will be extended to 6 seconds. If not Just close the connection.
 - QQ[群]: 1082037157
 ## OOP
 ```c++
