@@ -3,11 +3,9 @@
 - The c++ backend is low-key and powerful, and the v0.9 ultra-high-definition reset version of the web project is updated. This time, the level LT level trigger mode of wepoll in the Windows operating system is upgraded, which perfectly reproduces the level ET edge trigger. Note that it is a window system The epoll abstraction layer restores the glory of the linux system! Unlock the unlimited size d video playback function. It also provides a get_upload interface with unlimited friendship. If there are multi-core cloud host servers, it is also possible to cooperate with unlimited 8K video playback without stuttering.
 - 思想理念是：鱼和熊掌兼得。既要性能又要干净的代码，只有优点没有缺点，编译又快，运行又不慢，迭代便捷，维护却也不怎么困难。
 - The idea is: have your cake and eat it too. It requires both performance and clean code. It has only advantages and no disadvantages. It is fast to compile, not slow to run, easy to iterate, and not too difficult to maintain.
-- c++经典极简主义web后端项目v1.5版本现已发布！手撸油管后台自媒体服务，支持206分片请求点播跳转，完美播放任何本地视频！  
-- The v1.5 version of the C++web backend project has now been released! Hand rub YouTube background Personal media service, which supports 206 requests for on-demand jump, perfectly playing any local video!
 - 支持MinGW编译器， cmake -B build -G "MinGW Makefiles"替代 cmake -B build既可。
 - Support MinGW compiler, cmake -B build -G "MinGW Makefiles" can replace cmake -B build.
-- 2023年12月5日更新，支持了c++11，支持了http客户端，兼容jsonc，模拟现代json，修复了keep-alive保活策略，默认大约是6秒左右，也就是类似于防抖函数，在6秒内执行就延续套接字的时长到6秒，若没有就关闭连接[问你这服务器保活吗？答：保活]。
+- 2023年2月1日更新，支持了c++11，支持了http客户端，兼容jsonc，模拟现代json，修复了keep-alive保活策略，默认大约是6秒左右，也就是类似于防抖函数，在6秒内执行就延续套接字的时长到6秒，若没有就关闭连接[问你这服务器保活吗？答：保活]。
 - Updated on December 5, 2023, supports c++11, supports http client, is compatible with jsonc, simulates modern json, and fixes the keep-alive policy. The default is about 6 seconds, which is similar to preventing If the jitter function is executed within 6 seconds, the socket duration will be extended to 6 seconds. If not, the connection will be closed. [Ask you, does this server keep alive? Answer: Keep alive].
 - QQ[群]: 1082037157
 ## OOP
