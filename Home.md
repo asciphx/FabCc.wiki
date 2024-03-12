@@ -1,5 +1,5 @@
 # Welcome to the FabCc wiki! [[test link]](http://8.129.58.72:8080)  
-- 最近更新：2024年3月11号更新c++20协程，支持嵌套，兼容lambda表达式，成功对接旧版函数式协程。
+- 最近更新：2024年3月12号更新c++20协程，支持嵌套，兼容lambda表达式，成功对接旧版函数式协程。
 - Updated the c++20 coroutine on March 7, 2024, supporting nesting and compatibility with lambda expressions. Successfully integrated with the old version of the functional coroutine.
 - c++后端低调装逼高大上web项目v0.9超高清重制版更新，此次升级视窗操作系统中wepoll的电平LT水平触发模式，完美复现了电平ET边缘触发，重新让视窗系统的epoll抽象层再现了linux系统的荣光！解锁大小无上限d视频播放功能。还提供了一个友谊无上限的get_upload接口。如果有多核心云主机服务器，还可以进行合作无上限的8K视频无卡顿播放。
 - The c++ backend is low-key and powerful, and the v0.9 ultra-high-definition reset version of the web project is updated. This time, the level LT level trigger mode of wepoll in the Windows operating system is upgraded, which perfectly reproduces the level ET edge trigger. Note that it is a window system The epoll abstraction layer restores the glory of the linux system! Unlock the unlimited size d video playback function. It also provides a get_upload interface with unlimited friendship. If there are multi-core cloud host servers, it is also possible to cooperate with unlimited 8K video playback without stuttering.
