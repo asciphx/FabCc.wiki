@@ -1,6 +1,6 @@
 # Welcome to the FabCc wiki! 
-- 最近更新: RBTree和时间轮的高性能可撤销计时器🔥，基于box<>黑魔法管理协程内存，避免容器内存消耗等🌌
-- Recent update: High-performance timer based on RBTree and time wheel, which supports undo function🔥. Using box<> black magic to directly manage the memory of the coroutine to avoid container memory consumption, etc.🌌
+- 最近更新: RBTree和时间轮的高性能可撤销计时器🔥，最强黑魔法box<>管理协程内存，避免容器内存消耗等🌌
+- Recent update: High-performance timer based on RBTree and time wheel, which supports undo function🔥.The most powerful dark magic box<> to directly manage the memory of the coroutine to avoid container memory consumption, etc.🌌
 - 2024年4月12号更新c++20协程，支持嵌套，兼容lambda表达式，成功对接旧版函数式协程, 性能比旧版协程强了5%左右。关于编译,gcc或者clang可能需要强制指定set(CMAKE_CXX_STANDARD 20)才能使用c++20.编译器的版本支持情况 gcc >= 9.4(x86-64 gcc >= 10.1), clang >= 10.1, MSVC >= 19.28.29910.
 - Updated the c++20 coroutine on April 12, 2024, supporting nesting and compatibility with lambda expressions. Successfully integrated with the old version of the functional coroutine, the performance is about 5% better than the old coroutine.Regarding compilation, gcc or clang may need to forcefully specify set (CMAKE_CXX_STANDARD 20) to use c++20. Version gcc >= 9.4(x86-64 gcc >= 10.1), clang >= 10.1, MSVC >= 19.28.29910.
 - c++后端最低调不装逼高大上web项目v1.0正式版, 更新了c++20协程, 并使用宏做兼容，此次升级视窗操作系统中wepoll的电平LT水平触发模式，完美复现了电平ET边缘触发，重新让视窗系统的epoll抽象层再现了linux系统的荣光！解锁大小无上限d视频播放功能。还提供了一个友谊无上限的get_upload接口。如果有多核心云主机服务器，还可以进行合作无上限的8K视频无卡顿播放。
